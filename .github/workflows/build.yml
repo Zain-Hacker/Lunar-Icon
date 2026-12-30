@@ -17,6 +17,13 @@ jobs:
           repository: LiteLDev/preloader-android
           path: third_party/preloader-android
 
+      - name: Checkout fmt
+        uses: actions/checkout@v4
+        with:
+          repository: fmtlib/fmt
+          ref: 11.0.2
+          path: third_party/fmt
+
       - name: Set up Android NDK
         uses: nttld/setup-ndk@v1
         id: ndk
