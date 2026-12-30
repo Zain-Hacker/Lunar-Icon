@@ -11,6 +11,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Clone preloader-android
+        run: |
+          mkdir -p third_party
+          git clone --depth 1 https://github.com third_party/preloader-android
+
       - name: Set up Android NDK
         uses: nttld/setup-ndk@v1
         id: ndk
