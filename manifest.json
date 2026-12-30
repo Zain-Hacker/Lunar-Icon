@@ -1,0 +1,8 @@
+{
+  "name": "Lunar Icon",
+  "entry": "libOsLunarTagNative.so",
+  "type": "native",
+  "version": "1.0.0",
+  "description": "Clean third-person Lunar Icon nametag badge.",
+  "icon": "icon.png"
+}
