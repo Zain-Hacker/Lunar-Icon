@@ -7,7 +7,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 include(FetchContent)
 FetchContent_Declare(
     preloader_android
-    GIT_REPOSITORY https://github.com
+    GIT_REPOSITORY https://https://github.comLiteLDev/preloader-android.git
     GIT_TAG main
     GIT_SHALLOW TRUE
 )
